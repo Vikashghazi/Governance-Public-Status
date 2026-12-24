@@ -1,5 +1,5 @@
 {
-  "status": "unknown",
-  "verified": false,
-  "checkedAt": "2026-12-24T07:56:52.472Z"
+  "status": "alert",
+  "verified": true,
+  "checkedAt": "2026-12-24T09:47:09.154Z"
 }
