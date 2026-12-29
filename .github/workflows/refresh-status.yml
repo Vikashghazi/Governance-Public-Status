@@ -1,4 +1,5 @@
 name: Refresh sanitized governance status
+# Push-triggered refresh also reconciles the latest live monitor snapshot.
 
 on:
   schedule:
