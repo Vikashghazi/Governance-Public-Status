@@ -3,6 +3,8 @@ name: Refresh sanitized governance status
 # Manual publication reconciliation after a monitor snapshot update.
 
 on:
+  repository_dispatch:
+    types: [governance_status_updated]
   schedule:
     - cron: "*/5 * * * *"
   workflow_dispatch:
